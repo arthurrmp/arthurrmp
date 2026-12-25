@@ -11,9 +11,11 @@ i like making things that feel good to use.
 
 **[lukai - icon viewer for lol](https://iconviewer.lol)** — see and download icons for league of legends in a beautiful interface and great ux
 
-**[selfie-anywhere.app](https://apps.apple.com/us/app/selfie-anywhere-ai/id6755664364)** — send a photo, put a pin on the map and generate a realistic photo there
+**[blanked: draw logo quiz](https://apps.apple.com/us/app/blanked-draw-logo-quiz/id6818675163)** — fun game to draw logo and flags from memory
 
 **[speedra](https://speedra.arthurmachado.dev)** — beautiful liquid glass speedometer iOS app
+
+**[selfieport](https://apps.apple.com/us/app/selfie-anywhere-ai/id6755664364)** — send a photo, put a pin on the map and generate a realistic photo there
 
 **[blow it away](https://apps.apple.com/us/app/blow-it-away-breathe-relax/id6779361594)** — guided box breathing app
 
